@@ -3,3 +3,24 @@ KNOWLEDGE.md
 .env.local
 .DS_Store
 *.local
+
+# --- Never publish (added 2026-12-01) ---
+# Agent scratch copies
+.claude/
+# Raw phone media and working folders
+*.HEIC
+*.heic
+*.MOV
+*.mov
+photos/unedited*/
+photos/Alisher*/
+images/style*/
+images/style 1.png
+# Private documents: keep in finca-tariqa-private, never here
+*.pdf
+!logo/*.pdf
+*.zip
+# Private business pages (tax, payments, research)
+tariqa-tax-structure.html
+builder-payments.html
+business-research-2026.html

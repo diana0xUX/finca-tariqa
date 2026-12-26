@@ -50,8 +50,8 @@ When you detect a conflict between sources: state it, don't silently choose.
 - Local preview: `cd /Users/diana/Documents/finca-tariqa && python3 -m http.server 8765`, then open `http://localhost:8765/<page>.html`
 
 ### Navigation rules
-- Top nav order: Oranges · The Land · The Forest · Camp Tariqa · Our Mission · Journal · Support
-- "Support" uses class `nav-highlight` (renders in gold)
+- Top nav order: Oranges · The Land · About (`mission.html`) · Journal · Join (`volunteers.html`)
+- "Join" uses class `nav-highlight` (renders in gold)
 - Active page link uses class `active` (renders in terracotta)
 - Blog subdirectory pages (`blog/*.html`) use `../` prefix on all href links
 - Do not add or remove nav items without Diana's approval

@@ -166,3 +166,13 @@ lead: clamp(1rem, 1.6vw, 1.1rem), line-height: 1.75;
 **Status:** Accepted — deferred to domain launch
 
 **Source:** Diana (session 2026-08-19)
+
+---
+
+## 2026-12-26 — Content rules and page audit
+
+**Decision:** The site states only solid, confirmed things. No prices or costs, no mention of plans or applications without a confirmed result. Carbon, tourism, campaign and tree adoption content is taken down (adoption is paused). The forest page is merged into `land.html`; `mission.html` is a short About page; `volunteers.html` is a general "Come and help" page. Old URLs redirect. This replaces earlier entries on Stripe, wallet addresses and the camp.
+
+**Status:** Accepted
+
+**Source:** Diana (page-by-page audit, 2026-12-26)

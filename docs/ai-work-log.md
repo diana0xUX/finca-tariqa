@@ -77,3 +77,13 @@ Review `docs/decisions.md` for any decisions that need Diana's confirmation, par
 
 **Files affected:**
 - camp.html, volunteers.html, images/ (3 new files)
+
+---
+
+## 2026-12-26 — Claude Code — Content cleanup after Diana's audit
+
+**Task:** Apply Diana's page-by-page audit to the current site.
+
+**Changes:** Removed carbon, tourism, campaign, adoption, pricing and grant content. Eight pages are now redirects (camp, roadmap, fund, campaign, campaign-2026, forest, and two journal articles). Geology report cut to five chapters. Nav, footer, `sitemap.xml`, `sitemap.html` and `llms.txt` updated.
+
+**Note:** The narration of the 42°C and organic articles was not re-recorded, so it still includes removed or changed passages.

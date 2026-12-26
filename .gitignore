@@ -27,3 +27,7 @@ business-research-2026.html
 
 # Local draft pages: never publish
 *-draft.html
+
+# Internal working notes: local only, never publish (older versions stay in git history)
+docs/
+skills/

@@ -126,15 +126,14 @@ Do not convert an assumption into a fact in copy or documentation. If you are un
 
 Examples of known VERIFIED facts:
 - Location: Partida Puig Gros 34, Carcaixent, 46740, Valencia (39.118°N, 0.438°W)
-- Area: 4.5 ha total (2.8 ha groves, 1.7 ha pine/oak forest)
+- Area: 4.5 ha total (about 1.6 ha orange terraces, about 2.9 ha forest and rocky slope), from the farm map
 - Trees: ~1,100 orange trees, aged 32–70+ years
-- Varieties: Navelina, Navel Lane Late, Valencia Late
-- Carbon market: EU CRCF (Regulation 2024/3012), operational ~2028
+- Varieties: Clemenules, Navelina, Navel Lane Late
 
-Examples of ASSUMPTION or PROPOSED:
-- Carbon sequestration: "1–5 t/ha/yr" — range from literature, not measured on this land
-- Carbon price: "€30–80/tonne" — market range, not a commitment
-- DIC application timeline: Q4 2026 — Diana's plan, not confirmed by authorities
+Content rules from Diana (2026-12-26):
+- State only solid, confirmed things. No plans or applications without a confirmed result.
+- No prices or costs anywhere on the site.
+- No carbon, tourism, campaign or tree adoption content.
 
 ---
 
@@ -153,6 +152,8 @@ Examples of ASSUMPTION or PROPOSED:
 ---
 
 ## Where to find things
+
+`docs/` and `skills/` are local working notes. They are gitignored, and their last public version is in git history (commit `efa38d5`). Parts of them describe plans that no longer apply.
 
 | What | Where |
 |------|-------|
